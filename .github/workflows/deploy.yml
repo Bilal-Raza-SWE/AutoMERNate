@@ -1,8 +1,9 @@
 name: Deploy Microservices
 
+# Manual only: needs DOCKER_USERNAME / DOCKER_PASSWORD secrets and a reachable Kubernetes cluster.
+# Automatic builds run in ci-cd.yml.
 on:
-  push:
-    branches: [ main ]
+  workflow_dispatch:
 
 jobs:
   build-and-deploy:
